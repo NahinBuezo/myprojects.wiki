@@ -1,0 +1,4 @@
+Welcome to the myprojects wiki!
+Este proyecto consiste en l simulacion del popular juego de ahorcado, en el cual el programa seleccionara una palabra al hazar, chicha palabra o en este caso conjunto de palabras es leido de un archivo de texto y almacenado en un vector. Despues de seleccionar la palabra, el programa solocitara al usuario que ingrese un letra o palabra completa para adivinar cual es la palabra secreta.
+
+El usuario cuenta con un numero determinado de intentos fallidos, es decir el usuario tiene derecho a equivocarse un determinado numero de veces antes de perder, a medida se equivoca se muestra en patanlla el dibujo de un hombrecito ahoracado, dicho dibujo se crea a medida se equivoque el usuario y a la vez se muestra en parantalla el numero de intentos fallidos que le quedan.
